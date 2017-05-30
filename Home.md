@@ -1,5 +1,3 @@
 Welcome to the cinefilos-app wiki!
 
-Iniciar o banco de dados
-
-
+[Banco de dados](https://github.com/emanoelvianna/cinefilos-app/wiki/Iniciar-Banco-de-Dados)
